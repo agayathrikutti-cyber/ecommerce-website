@@ -1,0 +1,339 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background-color: hwb(0 89% 11%);
+
+}
+#header a{
+    text-decoration: none;
+    font-size: larger;
+    font-weight: bold;
+}
+#header a:hover{
+    color: #e40ca7;
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    
+}
+#navbar li{
+    list-style: none;
+    padding: 20px;
+    /* position: relative; */
+}
+#navbar li a{
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 100;
+    color: #7b7373;
+    /* transition: 0.3s ease   ; */
+}
+#navbar li a:hover{
+/* #navbar li a.ctive */
+    color: #e40ca7;
+}
+/* #navbar li a.active::after,
+#navbar li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    color: #e40ca7;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+} */
+#hero{
+    background-image: url("image2.jpg");
+    width: 100%;
+    height: 90vh;
+    background-size: cover;
+    padding: 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+#hero h3{
+    padding-bottom: 15px;
+    color: rgb(15, 132, 179);
+}
+#hero h1{
+    padding-bottom: 10px;
+    color: #18f7ad;
+}
+#hero h2{
+    padding-bottom: 10px;
+    color: hwb(261 9% 3%);
+}
+#hero p{
+    color: #afec1f;
+}
+#hero button{
+    padding: 10px;
+    margin: 20px;
+}
+#hero button:hover{
+    color: hsl(325, 94%, 51%);
+}
+.foot{
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.follow h4{
+    margin-bottom: 10px;
+}
+
+.foot  a{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    /* margin-bottom: 20px; */
+    text-decoration: none;
+}
+#saree{
+    background-color: rgb(91, 81, 81);
+    height: 150px;
+}
+#saree p{
+    text-align: center;
+    padding: 50px;
+    font-size: 50px;
+    color: #b0d90d;
+}
+/* .sareeimg{
+    display: flex;
+    justify-content: space-between;
+    background-color: whitesmoke;
+}
+.sarimg{
+    padding: 30px;
+}
+.sarimg i{
+    padding: 30px;
+}
+.sarimg img{
+    transition: 0.5s;
+}
+.sarimg:hover img{
+    transform: scale(1.1);
+}
+.chuttiimg{
+    display: flex;
+    justify-content: space-between;
+    background-color: whitesmoke;
+
+}
+.chutimg{
+    padding: 20px;
+}
+.chutimg img{
+    transition: 0.5s;
+}
+.chutimg:hover img{
+    transform: scale(1.1);
+}
+.chutimg i{
+    padding: 30px;
+} */
+ .myshop h1{
+    text-align: center;
+    padding: 30px;
+ }
+ /* .wholeproduct{
+    border: 1px solid black;
+    width: 150pxpx;
+ } */
+
+ 
+ .productimage{
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+
+    
+    /* margin: 120px; */
+
+ }
+ .productimage img{
+    transition: 0.5s;
+ }
+ .productimage:hover img{
+    transform: scale(1.1);
+ }
+ .car{
+    text-align: center;
+ }
+ #products{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    /* margin: 120px; */
+ }
+ .product{
+    border:none;
+    padding: 15px;
+    width: 150px;
+ }
+ button{
+    padding: 5px 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+ }
+#blog{
+    background-color: rgb(76, 70, 70);
+    height: 150px;
+}
+#blog p{
+    color: #ffff00ca;
+    text-align: center;
+    font-size: 70px;
+    padding: 30px;
+}
+.knowus{
+    background-color: #7fa7c3ca;
+    display: flex;
+    justify-content: flex-start;
+    padding: 50px;
+}
+.knowus h1{
+    text-align: center;
+    padding: 20px;
+}
+#out p{
+    padding:30px;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    margin: 10px;
+}
+#contactus{
+    padding: 50px;
+}
+.contact{
+    display: flex;
+    justify-content: flex-start;
+    padding: 50px;
+}
+.contact p{
+    font-size:30px;
+
+}
+.map{
+    margin-left: 300px;
+}
+.cart{
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 360px;
+    height: 100%;
+    background-color:#fff;
+    box-shadow: -2px 0 10px rgba(0,0,0, 0,1);
+    padding: 65px 20px 40px;
+    z-index: 100;
+    overflow: auto;
+    transition: 0.5s;
+}
+.cart.active{
+    right: 0;
+}
+.cart-title{
+    text-align: center;
+    font-size: 30px;
+}
+.cart-box{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.cart-box img{
+    width: 100px;
+    height: 140px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+.cart-detail{
+    display: grid;
+    gap:8px;
+    margin-right: auto;
+}
+.cart-product-title{
+    font-size: 16px;
+    line-height: 1;
+}
+.cart-price{
+    font-weight: 500;
+}
+.cart-quantity{
+    display: flex;
+    width: 100px;
+    border: 1px solid #999;
+    border-radius: 6px
+}
+.cart-quantity button{
+    background: transparent;
+    width: 30px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.cart-quantity #decrement{
+    color:#999;
+
+}
+.cart-quantity.number{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    border-left: 1px solid #999;
+    border-right: 1px solid #999;
+    cursor: default;
+}
+.cart-remove{
+    font-size: 25px;
+    cursor: pointer;
+}
+.total{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-top: 20px;
+    font-size: 18px;
+}
+.total-price{
+    margin-left: 10px;
+    font-weight: 600;
+}
+.btn-buy{
+    display: block;
+    padding: 10px 30px;
+    background: #e35f26;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    color:#fff;
+    margin: 20px auto 0;
+    cursor: pointer;
+}
+#cart-close{
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    font-size: 35px;
+    cursor: pointer;
+}
+
